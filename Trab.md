@@ -6,3 +6,6 @@
 [diagrama_use_cases_texto.pdf](https://github.com/user-attachments/files/18171623/diagrama_use_cases_texto.pdf)
 [requisitos_do_sistema.pdf](https://github.com/user-attachments/files/18171624/requisitos_do_sistema.pdf)
 [requisitos_do_utilizador.pdf](https://github.com/user-attachments/files/18171625/requisitos_do_utilizador.pdf)
+
+
+jopjpíj
